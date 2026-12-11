@@ -6,11 +6,17 @@ Website : https://horizon-aquitaine.github.io/peinture-batiment/
 
 WhatsApp : https://wa.me/33674061390
 
+Email : horizon-aquitaine@proton.me
+
 Linkedin : https://www.linkedin.com/company/horizon-aquitaine
 
 Facebook : https://www.facebook.com/people/Horizon-Aquitaine/61597329364414/
 
 Linktr : https://linktr.ee/horizonpeinture
+
+Solocal | Les Pages Jaunes : https://www.pagesjaunes.fr/pros/65705271
+
+Societé : https://www.societe.com/societe/512262494-512262494.html
 
 #
 
