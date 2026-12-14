@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/horizon-aquitaine/peinture-batiment/main/logo-horizon-peinture-seignosse.jpg" alt="Logo de l'entreprise Horizon Peinture générale du bâtiment à Seignosse" width="100%" height="100%">
+</p>
+
 ## Horizon
 
 Horizon | Peintre en bâtiment à Seignosse | Peinture générale en bâtiment et décoration à Seignosse, Hossegor, Capbreton, Dax, Bayonne, Biarritz, Anglet | 
