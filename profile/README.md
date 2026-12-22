@@ -24,6 +24,8 @@ Societé : https://www.societe.com/societe/512262494-512262494.html
 
 Hotfrog : https://www.hotfrog.com/company/AaJuzbQgc_2sOg7JYlKozQ/horizon/seignosse/painting-floor-wall-coverings
 
+Ville de Seignosse : https://www.seignosse.fr/entreprise/horizon-aquitaine
+
 #
 
 Horizon | Entreprise de Peinture générale en bâtiment | Finition & décoration | Artisan à Seignosse | Particuliers | Professionnels | Copropriétés | Maisons | Appartements | Villas | Résidences secondaires | Commerces | Bureaux | Rénovation | Neuf | | Hossegor | Capbreton | Dax | Soustons | Vieux-Boucau-les-Bains | Moliets-et-Maâ | Saint-Vincent-de-Tyrosse | Bayonne | Biarritz | Anglet | Labenne | Ondres | Peinture intérieure | Peinture extérieure | Ravalement de façade | Conseil couleurs | Murs | Plafonds | Boiseries | Volets | Portails | Enduits | Ponçage | Papier peint | Revêtements muraux | Préparation des supports | Finitions soignées | Chantier propre | Devis | Savoir-faire | Qualité | Proximité | Les Landes | Pays Basque | Aquitaine |
